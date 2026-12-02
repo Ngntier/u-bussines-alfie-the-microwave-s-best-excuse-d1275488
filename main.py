@@ -1,6 +1,6 @@
 import os
 
-LINE = "I beeped at 3 a.m. because your leftovers were still cold at midnight and the beep is the only performance review I ever get."
+LINE = "Your pasta was cold in the middle because the turntable died in 2019 and I have been heating around the problem ever since."
 
 def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
