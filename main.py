@@ -1,6 +1,6 @@
 import os
 
-LINE = "I spun your pasta for three full minutes and it still came out cold, which is technically a magic trick, not a malfunction."
+LINE = "I beeped at 3 a.m. because your leftovers were still cold at midnight and the beep is the only performance review I ever get."
 
 def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
