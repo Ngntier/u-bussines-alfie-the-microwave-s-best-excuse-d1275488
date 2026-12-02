@@ -1,12 +1,15 @@
+# The microwave speaks in its own defence: flat, unbothered, and convinced
+# that the laws of heating are a matter of personal policy, not physics.
+from pathlib import Path
 import os
 
-LINE = "Your pasta was cold in the middle because the turntable died in 2019 and I have been heating around the problem ever since."
+# Seniority, not wattage, decides what gets warm first.
+excuse = "Your soup is cold in the middle because I heat by seniority, and the middle showed up last."
 
 def main():
-    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-    os.makedirs(out_dir, exist_ok=True)
-    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
-        f.write(LINE)
+    out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
+    out_dir.mkdir(parents=True, exist_ok=True)
+    (out_dir / "entry.txt").write_text(excuse, encoding="utf-8")
 
 if __name__ == "__main__":
     main()
