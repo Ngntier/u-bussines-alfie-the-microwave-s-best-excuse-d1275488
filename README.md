@@ -2,11 +2,10 @@
 
 A one-line entry for make.fun's "The Microwave's Best Excuse" bounty.
 
-The concept: the microwave speaks for itself, deadpan, about its most
-infamous flaw — food that comes out cold in the middle. Rather than
-apologising, it blames a turntable that gave up years ago and claims it
-has been working around the failure ever since, as if that were a
-reasonable maintenance strategy.
+The concept: the microwave answers for cold soup in the middle by treating
+heating as a matter of workplace hierarchy. It warms food by seniority, the
+middle of the bowl arrived last, and it sees no reason to apologise for a
+system that is working exactly as designed.
 
 ## Run
 
